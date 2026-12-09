@@ -1,0 +1,1 @@
+{"log_file":"renomear_guias.log","name_regex":"Nome:\\s*([A-Za-zÀ-ú' ]+)","name_section_marker":"DADOS DO CONTRATANTE/PACIENTE","ocr_languages":"por+eng","poll_interval_seconds":2,"registration_regex":"(?<!\\d)(\\d{7})(?!\\d)","revisar_folder_name":"Revisar","stable_checks":2,"tesseract_cmd":"","watch_folder":"."}
